@@ -1,6 +1,6 @@
 ## Hi, I'm Dory!
-- I'm a **Dev Degree Intern @ Shopify**, part of the Dev Degree Program, an innovative work-integrated education program. I am currently working as a **security developer** for my third placement.
-- I am currently a 3rd year **Computer Science student** at Carleton University
+- I'm part of the **Dev Degree Program @ Shopify**, an innovative and highly selective work-integrated learning program. I am currently working as a **security engineer**.
+- I am currently a 4th year **Computer Science student** at Carleton University, minoring in Psychology and Math
 - I love learning, whether or not it's technological, and exploring how tech impacts different aspects of my life (the arts, activism, etc.) and the world
 ## 
 <!--
