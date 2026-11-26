@@ -1,7 +1,7 @@
 ## Hi, I'm Dory!
-- I'm part of the **Dev Degree Program @ Shopify**, an innovative and highly selective work-integrated learning program. I am currently working as a **security engineer**.
-- I am currently a 4th year **Computer Science student** at Carleton University, minoring in Psychology and Math
-- I love learning, whether or not it's technological, and exploring how tech integrates with different parts of my life, and the world
+- I'm part of the **Dev Degree Program @ Shopify**, an innovative and highly selective work-integrated learning program. I am currently working as a **security engineering intern**.
+- I am a 4th year **Computer Science student** at Carleton University, double minoring in Psychology and Math
+- I love learning, whether technological or not, and exploring how tech integrates with different parts of my life and the world around me
 ## 
 <!--
 ![Dory's GitHub stats](https://github-readme-stats-eight-gamma-35.vercel.app/api?username=doryzx&theme=merko&show_icons=true&count_private=true&hide=stars&show=prs_merged)
